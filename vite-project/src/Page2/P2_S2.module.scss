@@ -1,0 +1,149 @@
+@mixin eightmile{
+    width: 1320px;
+    height: 210px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    border: 0.3px solid gray;
+    border-radius: 20px;
+    .zagolovok{
+        width: 1280px;
+        height: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        h1{
+            font-size: 24px;
+        }
+        h1{
+            font-size: 26px;
+            color: #1DBF73;
+        }
+    }
+    .niz{
+        width: 1280px;
+        height: 130px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .chel{
+            width: 470px;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            img{
+                width: 120px;
+                height: 120px;
+            }
+            .opisanie{
+                width: 330px;
+                height: 100px;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                justify-content: space-evenly;
+                h1{
+                    font-size: 18px;
+                }
+                p{
+                    font-size: 18px;
+                }
+                .otzyvy{
+                    width: 250px;
+                    height: 30px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    img{
+                        width: 150px;
+                        height: 30px;
+                    }
+                }
+            }
+        }
+        .vremya{
+            width: 170px;
+            height: 120px;
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: space-between;
+            p{
+                font-size: 14px;
+                color: #656084;
+            }
+            p1{
+                font-size: 18px;
+                color: #656084;
+            }
+        }
+    }
+}
+@mixin jjja{
+    width: 195px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0.3px solid gray;
+    border-radius: 30px;
+}
+.sect2{
+    width: 100vw;
+    height: 2625px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    .shapka{
+        width: 1320px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        h1{
+            font-size: 24px;
+        }
+        .filtr{
+            width: 760px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            .ceny{
+                width: 420px;
+                height: 40px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                .knopka{
+                    @include jjja;
+                }
+            }
+            .sort{
+                width: 310px;
+                height: 40px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border: 0.3px solid gray;
+                border-radius: 30px;
+            }
+        }
+    }
+    .kartochka{
+        @include eightmile;
+    }
+    .eshche{
+        width: 240px;
+        height: 50px;
+        background-color: white;
+        border: 0.3px solid #1DBF73;
+        border-radius: 30px;
+        font-size: 18px;
+        color: #1DBF73;
+        cursor: pointer;
+    }
+}

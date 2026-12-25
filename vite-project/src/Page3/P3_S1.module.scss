@@ -1,0 +1,99 @@
+.sect1{
+    width: 100vw;
+    height: 750px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #F7F6FF;
+}
+.bok{
+    width: 230px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: absolute;
+    top: 300px;
+    left: 0;
+    padding: 12px 18px;
+    background-color: #f79438;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    font-size: 16px;
+    color: #ffffff;
+}
+.strelka{
+    font-size: 14px;
+}
+.centrov{
+    width: 1300px;
+    height: 360px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.opisanie{
+    width: 645px;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-around;
+    p{
+        font-size: 24px;
+        color: #f79438;
+    }
+    h1{
+        font-size: 36px;
+    }
+    span{
+        color: #1DBF73;
+    }
+    .abzac{
+        font-size: 14px;
+        color: black;
+    }
+}
+.navyki{
+    width: 585px;
+    height: 90px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    span{
+        width: 120px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 0.2px solid gray;
+        border-radius: 30px;
+        font-size: 14px;
+        color: black;
+    }
+}
+.knopka{
+    width: 645px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #efedf7;
+    border: none;
+    border-radius: 20px;
+    font-size: 18px;
+    color: #2b2d35;
+    cursor: pointer;
+    .strelochka{
+        font-size: 13px;
+        color: black;
+    }
+}
+.kartinka{
+    width: 380px;
+}
+.foto{
+    width: 100%;
+    height: auto;
+}

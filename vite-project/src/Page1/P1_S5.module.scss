@@ -1,0 +1,61 @@
+@mixin bulk1n{
+    width: 530px;
+    height: 590px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    h1{
+        font-size: 24px;
+        color: white;
+    }
+    p{
+        font-size: 20px;
+        color: white;
+    }
+    .spisok{
+        width: 530px;
+        height: 330px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        .kartochka{
+            width: 530px;
+            height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: start;
+            gap: 20px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 20px;
+        }
+    }
+    .knopka{
+        width: 220px;
+        height: 70px;
+        background-color: #5E4EDB;
+        border: none;
+        border-radius: 60px;
+        font-size: 20px;
+        color: white;
+        cursor: pointer;
+    }
+}
+.sect5{
+    width: 100vw;
+    height: 730px;
+    background-image: url(../assets/FONBET.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    .centrov{
+        width: 850px;
+        height: 730px;
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        .blok{
+            @include bulk1n;
+        }
+    }
+}

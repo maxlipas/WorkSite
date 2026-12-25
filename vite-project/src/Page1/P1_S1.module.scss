@@ -1,0 +1,104 @@
+.sect1{
+    width: 100vw;
+    height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F6FAFD;
+    .centrov{
+        width: 1320px;
+        height: 630px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .levo{
+            width: 600px;
+            height: 530px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            h1{
+                font-size: 36px;
+                color: black;
+                span{
+                    color: #1DBF73;
+                }
+            }
+            p{
+                font-size: 20px;
+                color: black;
+            }
+            .Poisk{
+                width: 530px;
+                height: 60px;
+                display: flex;
+                .pole{
+                    width: 530px;
+                    height: 60px;
+                    padding: 10px;
+                    background-color: #F2F0FE;
+                    border: none;
+                    border-radius: 30px;
+                    font-size: 16px;
+                    color: #656084;
+                }
+                .nayti{
+                    width: 150px;
+                    height: 60px;
+                    position: relative;
+                    right: 119px;
+                    z-index: 0;
+                    background-color: #FBA457;
+                    border: none;
+                    border-radius: 30px;
+                    font-size: 16px;
+                    color: white;
+                    cursor: pointer;
+                }
+            }
+            .kategorii{
+                width: 525px;
+                height: 200px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                .kub{
+                    width: 525px;
+                    height: 150px;
+                    display: flex;
+                    justify-content: space-between;
+                    flex-wrap: wrap;
+                    .kartinka1{
+                        width: 120px;
+                        height: 40px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        background-color: #F2F0FE;
+                        border: 0.3px solid gray;
+                        border-radius: 30px;
+                        text-align: center;
+                        p{
+                            font-size: 14px;
+                        }
+                    }
+                    .kartinka2{
+                        width: 120px;
+                        height: 40px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        background-color: #F2F0FE;
+                        border: 0.3px solid #FBA457;
+                        border-radius: 30px;
+                        text-align: center;
+                        p{
+                            font-size: 14px;
+                            color: #FBA457;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

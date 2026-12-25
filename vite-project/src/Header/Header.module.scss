@@ -1,0 +1,357 @@
+header{
+    width: 100vw;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F6FAFD;
+}
+nav{
+    width: 1320px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    li{
+        width: 585px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        h1{
+            font-size: 20px;
+        }
+    }
+}
+.Kirkorov{
+    width: 320px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .Oksimiron{
+        width: 150px;
+        height: 40px;
+        background-color: #F2F0FE;
+        border: none;
+        border-radius: 30px;
+        font-size: 16px;
+        color: #1DBF73;
+    }
+    .Oksimiron:hover{
+        background-color: #1DBF73;
+        color: white;
+        transition: 0.3s;
+    }
+}
+.ssylka{
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+    list-style: none;
+}
+.Shapka{
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+    list-style: none;
+}
+.zeleniy{
+    font-size: 16px;
+    color: #1DBF73;
+}
+.okno1{
+    width: 810px;
+    height: 820px;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    .stolbik{
+        width: 510px;
+        height: 820px;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: space-between;
+        .seredina{
+            width: 510px;
+            height: 590px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            .polya{
+                width: 510px;
+                height: 230px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                .stroka{
+                    width: 510px;
+                    height: 70px;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: start;
+                    justify-content: space-around;
+                    h1{
+                        font-size: 18px;
+                    }
+                    .vvod{
+                        width: 510px;
+                        height: 30px;
+                        border-top: none;
+                        border-right: none;
+                        border-left: none;
+                    }
+                }
+                .galochka{
+                    width: 510px;
+                    height: 20px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    .zabyl{
+                        background-color: white;
+                        border: none;
+                        color: #FBA457;
+                        text-decoration: none;
+                        list-style: none;
+                        cursor: pointer;
+                    }
+                }
+            }
+            .vhod{
+                width: 510px;
+                height: 120px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: space-evenly;
+                .voyti{
+                    width: 510px;
+                    height: 50px;
+                    background-color: #1DBF73;
+                    border: none;
+                    border-radius: 30px;
+                    font-size: 18px;
+                    color: white;
+                    cursor: pointer;
+                }
+                .gugl{
+                    width: 510px;
+                    height: 50px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 10px;
+                    background-color: #2D3748;
+                    border: none;
+                    border-radius: 30px;
+                    font-size: 18px;
+                    color: white;
+                    cursor: pointer;
+                }
+            }
+            .Ousmane{
+                width: 510px;
+                height: 20px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                color: #616161;
+                .Zdes{
+                    background-color: white;
+                    border: none;
+                    color: #FBA457;
+                    text-decoration: none;
+                    list-style: none;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+}
+.okno2{
+    width: 810px;
+    height: 820px;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    .stolbik{
+        width: 510px;
+        height: 820px;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: space-between;
+        .seredina{
+            width: 510px;
+            height: 700px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            .polya{
+                width: 510px;
+                height: 640px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                .stroka{
+                    width: 510px;
+                    height: 70px;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: start;
+                    justify-content: space-around;
+                    h1{
+                        font-size: 18px;
+                    }
+                    .vvod{
+                        width: 510px;
+                        height: 30px;
+                        border-top: none;
+                        border-right: none;
+                        border-left: none;
+                    }
+                }
+                .galochka{
+                    width: 510px;
+                    height: 20px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: start;
+                    gap: 20px;
+                    .zabyl{
+                        color: #FBA457;
+                        text-decoration: none;
+                        list-style: none;
+                    }
+                }
+                .Mbappe{
+                    width: 510px;
+                    height: 50px;
+                    background-color: #1DBF73;
+                    border: none;
+                    border-radius: 30px;
+                    font-size: 16px;
+                    color: white;
+                    cursor: pointer;
+                }
+            }
+            .vhod{
+                width: 510px;
+                height: 120px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: space-evenly;
+                .voyti{
+                    width: 510px;
+                    height: 50px;
+                    background-color: #1DBF73;
+                    border: none;
+                    border-radius: 30px;
+                    font-size: 18px;
+                    color: white;
+                    cursor: pointer;
+                }
+                .gugl{
+                    width: 510px;
+                    height: 50px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 10px;
+                    background-color: #2D3748;
+                    border: none;
+                    border-radius: 30px;
+                    font-size: 18px;
+                    color: white;
+                    cursor: pointer;
+                }
+            }
+            .Ousmane{
+                width: 510px;
+                height: 20px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                color: #616161;
+                .Zdes{
+                    background-color: white;
+                    border: none;
+                    color: #FBA457;
+                    text-decoration: none;
+                    list-style: none;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+}
+.okno3{
+    width: 810px;
+    height: 820px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    .stolbik{
+        width: 510px;
+        height: 700px;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: space-between;
+        .seredina{
+            width: 510px;
+            height: 395px;
+            display: flex;
+            flex-direction: column;
+            .zagolovok{
+                width: 445px;
+                height: 70px;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                justify-content: space-between;
+            }
+            .kody{
+                width: 510px;
+                height: 250px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: space-around;
+                .stroka{
+                    width: 510px;
+                    height: 70px;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: start;
+                    justify-content: space-around;
+                    h1{
+                        font-size: 18px;
+                    }
+                    .vvod{
+                        width: 510px;
+                        height: 30px;
+                        border-top: none;
+                        border-right: none;
+                        border-left: none;
+                    }
+                }
+                .Mbappe{
+                    width: 510px;
+                    height: 50px;
+                    background-color: #1DBF73;
+                    border: none;
+                    border-radius: 30px;
+                    font-size: 16px;
+                    color: white;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+}

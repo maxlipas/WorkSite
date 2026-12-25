@@ -1,0 +1,106 @@
+$colors: black;
+@mixin zxc{
+    width: 1300px;
+    height: 310px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+footer{
+    width: 100vw;
+    height: 460px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F2F0FE;
+    .glavniy{
+        @include zxc;
+        .polosa{
+            width: 1300px;
+            height: 240px;
+            display: flex;
+            align-items: start;
+            justify-content: space-between;
+            .perviy{
+                width: 195px;
+                height: 240px;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                justify-content: space-between;
+                h1{
+                    font-size: 24px;
+                }
+                .spisok{
+                    width: 160px;
+                    height: 180px;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: start;
+                    justify-content: space-around;
+                    color: $colors;
+                }
+            }
+            .vtoroy{
+                width: 170px;
+                height: 180px;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                justify-content: space-between;
+                h1{
+                    font-size: 24px;
+                }
+                .spisok{
+                    width: 170px;
+                    height: 125px;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: start;
+                    justify-content: space-around;
+                    color: $colors;
+                }
+            }
+            .tretiy{
+                width: 180px;
+                height: 130px;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                justify-content: space-between;
+                h1{
+                    font-size: 24px;
+                }
+                .spisok{
+                    width: 180px;
+                    height: 70px;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: start;
+                    justify-content: space-around;
+                    color: $colors;
+                }
+            }
+            .chetvertiy{
+                width: 290px;
+                height: 110px;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                justify-content: space-between;
+                h1{
+                    font-size: 24px;
+                }
+                .spisok{
+                    width: 290px;
+                    height: 50px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    color: $colors;
+                }
+            }
+        }
+    }
+}

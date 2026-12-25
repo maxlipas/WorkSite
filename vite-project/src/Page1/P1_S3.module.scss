@@ -1,0 +1,81 @@
+.sect3{
+    width: 100vw;
+    height: 720px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F6FAFD;
+    .centrov{
+        width: 1320px;
+        height: 630px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        .topka{
+            width: 1320px;
+            height: 560px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            .kartochka{
+                width: 420px;
+                height: 260px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: space-around;
+                border: 3px solid #F2F0FE;
+                border-radius: 20px;
+                .chel{
+                    width: 370px;
+                    height: 150px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-around;
+                    .opisanie{
+                        width: 180px;
+                        height: 120px;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        p{
+                            font-size: 16px;
+                            color: black;
+                        }
+                        h1{
+                            font-size: 18px;
+                            color: #FBA457;
+                        }
+                    }
+                }
+                .napisat{
+                    width: 380px;
+                    height: 40px;
+                    background-color: #F7F6FF;
+                    border: 1px solid #1DBF73;
+                    border-radius: 30px;
+                    font-size: 16px;
+                    color: #1DBF73;
+                    cursor: pointer;
+                }
+                .napisat:hover{
+                    background-color: #1DBF73;
+                    color: white;
+                    transition: 0.2s;
+                }
+            }
+            .kartochka2{
+                width: 420px;
+                height: 260px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background-color: #F2F0FE;
+                border-radius: 20px;
+                font-size: 10px;
+                color: #1DBF73;
+                text-align: center;
+            }
+        }
+    }
+}

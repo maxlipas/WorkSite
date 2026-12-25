@@ -1,0 +1,48 @@
+header{
+    width: 100vw;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F7F6FF;
+}
+nav{
+    width: 1320px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    li{
+        width: 585px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        h1{
+            font-size: 20px;
+        }
+    }
+    .kovrik{
+        width: 370px;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+.put{
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+    list-style: none;
+}
+.Menu{
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+    list-style: none;
+}
+.zelenka{
+    font-size: 16px;
+    color: #1DBF73;
+}

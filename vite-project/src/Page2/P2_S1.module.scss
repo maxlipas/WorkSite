@@ -1,0 +1,124 @@
+@mixin asd{
+    width: 120px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0.3px solid gray;
+    border-radius: 30px;
+    text-align: center;
+    p{
+        font-size: 14px;
+    }
+}
+@mixin sad{
+    width: 120px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0.3px solid #FBA457;
+    border-radius: 30px;
+    text-align: center;
+    p{
+        font-size: 14px;
+        color: #FBA457;
+    }
+}
+.sect1{
+    width: 100vw;
+    height: 690px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F7F6FF;
+    .centrov{
+        width: 1050px;
+        height: 410px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        text-align: center;
+        h1{
+            font-size: 36px;
+            span{
+                color: #1DBF73;
+            }
+        }
+        .Poisk{
+            width: 530px;
+            height: 60px;
+            display: flex;
+            .pole{
+                width: 645px;
+                height: 60px;
+                position: relative;
+                left: 44px;
+                z-index: 0;
+                padding: 10px;
+                background-color: #F2F0FE;
+                border: none;
+                border-radius: 30px;
+                font-size: 16px;
+                color: #656084;
+            }
+            .nayti{
+                width: 150px;
+                height: 60px;
+                position: relative;
+                right: 44px;
+                z-index: 0;
+                background-color: #FBA457;
+                border: none;
+                border-radius: 30px;
+                font-size: 16px;
+                color: white;
+                cursor: pointer;
+            }
+        }
+        .kub{
+            width: 730px;
+            height: 70px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            .ryad1{
+                width: 660px;
+                height: 40px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 5px;
+                .kartinka1{
+                    @include asd;
+                }
+            }
+            .ryad2{
+                width: 730px;
+                height: 40px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 20px;
+                .kartinka1{
+                    @include asd;
+                }
+                .kartinka2{
+                    @include sad;
+                }
+            }
+        }
+    }
+    p{
+        font-size: 24px;
+    }
+    span{
+        color: #1DBF73;
+    }
+    p1{
+        font-size: 24px;
+        color: #1DBF73;
+    }
+}

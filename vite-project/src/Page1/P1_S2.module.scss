@@ -1,0 +1,81 @@
+.sect2{
+    width: 100vw;
+    height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F6FAFD;
+    .centrov{
+        width: 1320px;
+        height: 650px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        .Kontent{
+            width: 1320px;
+            height: 580px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            .kartochka{
+                width: 420px;
+                height: 270px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border: 3px solid #F2F0FE;
+                border-radius: 20px;
+                .vnutri{
+                    width: 380px;
+                    height: 230px;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: start;
+                    justify-content: space-between;
+                    p{
+                        font-size: 17px;
+                    }
+                    .shapka{
+                        width: 290px;
+                        height: 40px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: start;
+                        gap: 20px;
+                        font-size: 7px;
+                        img{
+                            width: 40px;
+                            height: 40px;
+                        }
+                    }
+                    .smotret{
+                        width: 380px;
+                        height: 40px;
+                        background-color: #F7F6FF;
+                        border: 1px solid #1DBF73;
+                        border-radius: 30px;
+                        font-size: 16px;
+                        color: #1DBF73;
+                        cursor: pointer;
+                    }
+                    .smotret:hover{
+                        background-color: #1DBF73;
+                        color: white;
+                        transition: 0.2s;
+                    }
+                }
+            }
+            .kartochka2{
+                width: 420px;
+                height: 270px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background-color: #F2F0FE;
+                border-radius: 20px;
+                font-size: 18px;
+                color: #1DBF73;
+            }
+        }
+    }
+}
